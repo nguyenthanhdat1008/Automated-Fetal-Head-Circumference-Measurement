@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dữ liệu và checkpoint
+data/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Output / file tạm
+predictions/
+outputs/
+*.log
+
+# Hệ điều hành / IDE
+.DS_Store
+.idea/
+.vscode/
